@@ -3,3 +3,7 @@
 > In CESM1.2, the ocean and ice must be on the same grid, but the atmosphere and land and river runoff can each be on different grids. Each component determines its own unique grid decomposition based upon the total number of pes assigned to that component.
 
 From [here](http://www.cesm.ucar.edu/models/cesm1.2/cesm/doc/usersguide/x32.html)
+
+[Grid naming conventions](http://www.cesm.ucar.edu/models/cesm1.2/cesm/doc/usersguide/c513.html#grid_names)
+
+[Supported grid resolutions](http://www.cesm.ucar.edu/models/cesm1.2/cesm/doc/modelnl/grid.html)
