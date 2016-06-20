@@ -19,6 +19,6 @@ There are several basic kinds of grid:
   - Example: `gx3v7` is a 3 degree displaced pole, with 100 cells in latitude by 116 cells in longitude
   - Used for: ocean, sea ice
 
-In CESM, there are complex rules governing which grids can be used together for different model components. While it is possible for the user to define a grid or grid combination, it's best to stick with a predefined setting. All existing grid settings are defined in [config_grid.xml](https://github.com/beaucronin/cesm-1_2_2/blob/sunshine/scripts/ccsm_utils/Case.template/config_grid.xml), and the same information is available in [this web page](http://www.cesm.ucar.edu/models/cesm1.2/cesm/doc/modelnl/grid.html).
+In CESM, there are complex rules governing which grids can be used together for different model components. While [it is possible for the user to define](http://www.cesm.ucar.edu/models/cesm1.2/cesm/doc/usersguide/x2417.html) a new grid combination, it's best to stick with a predefined setting. All existing grid settings are defined in [config_grid.xml](https://github.com/beaucronin/cesm-1_2_2/blob/sunshine/scripts/ccsm_utils/Case.template/config_grid.xml), and the same information is available in [this web page](http://www.cesm.ucar.edu/models/cesm1.2/cesm/doc/modelnl/grid.html).
 
 [Grid naming conventions](http://www.cesm.ucar.edu/models/cesm1.2/cesm/doc/usersguide/c513.html#grid_names)
