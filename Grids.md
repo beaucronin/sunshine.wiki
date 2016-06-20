@@ -14,10 +14,12 @@ There are several basic kinds of grid:
   - [Common resolutions](https://climatedataguide.ucar.edu/climate-model-evaluation/common-spectral-model-grid-resolutions)
 - **Cubed Sphere** or spectral element grids
   - Example: `ne30np4` is a 1 degree cubed sphere, with 48,602 cells
-  - Used for: atmosphere
+  - Used for: atmosphere, land
 - **Displaced Pole** grids are finite volume grids where the pole has been moved under Greenland in order to keep that singularity out of the domain of the model
   - Example: `gx3v7` is a 3 degree displaced pole, with 100 cells in latitude by 116 cells in longitude
   - Used for: ocean, sea ice
+
+In CESM, there are complex rules governing which grids can be used together for different model components. While it is possible for the user to define a grid or grid combination, it's best to stick with a predefined setting. All existing grid settings are defined in [config_grid.xml](https://github.com/beaucronin/cesm-1_2_2/blob/sunshine/scripts/ccsm_utils/Case.template/config_grid.xml)
 
 [Grid naming conventions](http://www.cesm.ucar.edu/models/cesm1.2/cesm/doc/usersguide/c513.html#grid_names)
 
