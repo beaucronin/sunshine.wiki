@@ -6,16 +6,16 @@ From [here](http://www.cesm.ucar.edu/models/cesm1.2/cesm/doc/usersguide/x32.html
 
 There are several basic kinds of grid:
 
-- *Finite Volume* grids store the average value of a quantity or function within each zone
+- **Finite Volume** grids store the average value of a quantity or function within each zone
   - Example: `f19` or `1.9x2.5` is 1.9 by 2.5 degrees, and is 144 (360 / 2.5) by 96 (180 / 1.9) cells
   - Used for: atmosphere, land
-- *Global Spectral* or Gaussian grids use [(sums of) spherical harmonics](http://www.climate.be/textbook/chapter3_node20.xml), with the resolution determined by the number of basis functions included in the sum
+- **Global Spectral** or Gaussian grids use [(sums of) spherical harmonics](http://www.climate.be/textbook/chapter3_node20.xml), with the resolution determined by the number of basis functions included in the sum
   - Example: `T85` is about 1.4 degrees, and is 128 cells in latitude by 256 cells in longitude
   - [Common resolutions](https://climatedataguide.ucar.edu/climate-model-evaluation/common-spectral-model-grid-resolutions)
-- *Cubed Sphere* or spectral element grids
+- **Cubed Sphere** or spectral element grids
   - Example: `ne30np4` is a 1 degree cubed sphere, with 48,602 cells
   - Used for: atmosphere
-- *Displaced Pole* grids are finite volume grids where the pole has been moved under Greenland in order to keep that singularity out of the domain of the model
+- **Displaced Pole** grids are finite volume grids where the pole has been moved under Greenland in order to keep that singularity out of the domain of the model
   - Example: `gx3v7` is a 3 degree displaced pole, with 100 cells in latitude by 116 cells in longitude
   - Used for: ocean, sea ice
 
